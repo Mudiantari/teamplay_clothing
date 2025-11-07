@@ -1,3 +1,43 @@
+/* font poppins */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+
+/* body setting */
+.body-setting{
+    @apply flex flex-col justify-center items-center font-Poppins w-full bg-BgFC lg:text-base text-sm
+}
+
+.margin{
+    @apply 2xl:mx-[80px] lg:mx-[60px] md:mx-[30px] mx-6 3xl:mx-[10%] 4xl:mx-[16%]
+}
+
+
+.margin-bottom {
+  @apply 2xl:mb-[120px] xl:mb-[100px] lg:mb-[80px] md:mb-[70px] mb-[60px]
+}
+
+
+
+/* style for text title for some section */
+.div-text-title-and-name-of-section{
+    @apply flex flex-col md:justify-center md:text-center md:items-center
+}
+
+.div-hr-and-name-of-section{
+    @apply flex items-center gap-2
+}
+
+.hr-in-some-section{
+    @apply border border-opacity-50 lg:w-8 w-7 border-secondary
+}
+
+.text-name-of-section{
+    @apply text-opacity-50 text-secondary
+}
+
+.text-title-of-section{
+    @apply text-2xl font-semibold text-secondary lg:text-4xl md:text-3xl
+}
